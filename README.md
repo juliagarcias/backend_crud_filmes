@@ -1,6 +1,6 @@
 # Atividade Prática 2 - N2 - CRUD - BACKEND - FILMES
 
-Realizada por: Julia Garcia e Jennifer Lopes
+**Realizada por: Julia Garcia e Jennifer Lopes**
 
 Nessa aula criamos um sistema mínimo de backend com CRUD e uma arquitetura services/controllers
 
